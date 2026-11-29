@@ -46,5 +46,6 @@ class TestCLI:
         """Test that running with no args shows help."""
         result = runner.invoke(app, [])
 
-        assert result.exit_code == 0
+        # Click 8.2+ exits with 2 when no_args_is_help shows the help.
+        assert result.exit_code == 2
         assert "Usage" in result.stdout or "Commands" in result.stdout

@@ -107,15 +107,18 @@ Use markers to categorize tests:
 ```python
 import pytest
 
+
 @pytest.mark.unit
 def test_fast_isolated():
     """Unit test - fast and isolated."""
     pass
 
+
 @pytest.mark.integration
 def test_with_dependencies():
     """Integration test - may use external services."""
     pass
+
 
 @pytest.mark.slow
 def test_long_running():
